@@ -1,0 +1,11 @@
+{
+    "the": 0,
+    "cat": 1,
+    "chased": 3,
+    "dog": 2,
+    "capital": 4,
+    "of": 5,
+    "France": 6,
+    "is": 7,
+    "<unk>": 8
+}
